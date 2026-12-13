@@ -42,6 +42,9 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
+  - icon: university
+    icon_pack: fas
+    link: https://profiles.ucr.edu/thomas.bury
   # - icon: twitter
   #   icon_pack: fab
   #   link: https://twitter.com/ThomasMBury
@@ -80,5 +83,7 @@ I'm an assistant professor in the <a href="https://mathdept.ucr.edu/" target="_b
 My work lies at the intersection of nonlinear dynamics, data science, and machine learning. I develop mathematical and computational methods to better understand complex systems, with applications to cardiology, and ecology and the climate. A central theme of my research is the study of tipping points and early warning signals in dynamical systems, and the design of tools that translate mathematical insight into practical scientific applications (<a href="https://www.youtube.com/watch?v=pfm7OqBVA6I&ab_channel=TEDxTalks" target="_blank">TEDx talk</a>).
 
 
+
+{{< icon name="university" pack="fas" >}} <a href="https://profiles.ucr.edu/thomas.bury" target="_blank" rel="noopener">UCR Faculty Profile</a>
 
 {{< icon name="download" pack="fas" >}} {{< staticref "uploads/thomas_bury_cv.pdf" "newtab" >}}Curriculum Vitae{{< /staticref >}}
